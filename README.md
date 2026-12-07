@@ -15,14 +15,14 @@ This sample demonstrates how to integrate a [DateRangePicker](https://www.syncfu
 ## Prerequisites
 
 - Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- .NET 10 SDK
 
 ## How to Run the Project
 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file located inside the `DateRangePickerFiltering` project folder.
+2. Open the `DateRangePickerFiltering.sln` solution file in the repository root.
 3. Restore all NuGet packages.
 4. Set the appropriate startup project from the solution if required.
 5. Build the solution.
