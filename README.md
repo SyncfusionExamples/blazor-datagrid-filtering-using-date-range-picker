@@ -14,36 +14,37 @@ This sample demonstrates how to integrate a [DateRangePicker](https://www.syncfu
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution file located inside the `DateRangePickerFiltering` project folder.
-3. Restore all NuGet packages.
-4. Set the appropriate startup project from the solution if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`DateRangePickerFiltering.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory located inside the `DateRangePickerFiltering` folder.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `DateRangePickerFiltering.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local application URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `DateRangePickerFiltering/Pages/` — contains the page that renders the Grid and custom filter menu implementation. 
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
